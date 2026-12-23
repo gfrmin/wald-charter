@@ -1,0 +1,2 @@
+This is the law of [wald](https://github.com/gfrmin/wald), a small kernel that chooses acts by exact Bayesian decision theory: the signed pages (`CHARTER*.md`, `SURFACE*.md`), and in `laws/` the kit that judges any implementation against them.
+It is no longer developed. [`HANDOFF.md`](HANDOFF.md) is the manual as of 2026-10-02: start there, and expect its "next steps" and the state of other repositories to be out of date.
